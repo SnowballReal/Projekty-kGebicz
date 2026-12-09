@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">losowanie losowannie</string>
+    <string name="title">Losowanie liczb</string>
+    <string name="flavor_text1">Podaj 10 liczb calkowitych</string>
+    <string name="hint">np. 12, 1 , 14, 41,45, 6, 78, 3</string>
+    <string name="sortButton">sortuj</string>
+    <string name="clearButton">wyczyść</string>
+    <string name="wynikSortowania">wynik sortowania : </string>
+</resources>
