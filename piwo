@@ -1,0 +1,26 @@
+
+//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
+// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
+public class Main {
+    public static void main(String[] args) {
+        Scanner scan = new Scanner(System.in);
+        String choinka = "";
+        System.out.print("podaj wysokość choinki warjacie");
+        int h1 = scan.nextInt(); //gałęzie
+        System.out.print("podaj wysokość pnia warjacie");
+        int h2 = scan.nextInt(); //pień
+
+        for (int i = 0; i < h1; i++){
+            for (int j = 0; j < h1;j++){
+                if (h1 == Math.round(h1/2)){
+                choinka +="*";
+                }else {
+                    choinka += " ";
+                }
+            }
+            System.out.println(choinka);
+            choinka += "*";
+        }
+
+    }
+}
